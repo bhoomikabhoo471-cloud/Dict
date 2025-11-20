@@ -1,0 +1,38 @@
+#1 Create a Dictionary
+student = {
+    "name": "Rahul",
+    "age": 20,
+    "course": "Python"
+}
+print("Initial Dictionary:", student)
+
+#2 Access Values
+print("Name:", student["name"])
+print("Age:", student["age"])
+
+#3 Add New Item
+student["city"] = "Bangalore"
+print("After Adding City:", student)
+
+#4 Update Value
+student["age"] = 21
+print("After Updating Age:", student)
+
+#5 Remove Item
+student.pop("course")
+print("After Removing 'course':", student)
+
+#6 Loop Through Dictionary
+print("\nLooping Through Dictionary:")
+for key, value in student.items():
+    print(key, ":", value)
+
+#7 Nested Dictionary
+college = {
+    "student1": {"name": "Rahul", "age": 20},
+    "student2": {"name": "Anita", "age": 22}
+}
+
+print("\nNested Dictionary Example:")
+print("Student1 Name:", college["student1"]["name"])
+print("Student2 Age:", college["student2"]["age"])
